@@ -3,4 +3,5 @@
   * [Usage](https://github.com/teceP/CSSCreatorForOHDM/wiki/Usage)
     * [Tutorial](https://github.com/teceP/CSSCreatorForOHDM/wiki/Usage#Tutorial)
     * [Command line modifiers](https://github.com/teceP/CSSCreatorForOHDM/wiki/Usage%3A-Command-line-modifiers)
+  * [Informations](https://github.com/teceP/CSSCreatorForOHDM/wiki/String-similarity)
   * [TODO](https://github.com/teceP/CSSCreatorForOHDM/wiki/Todo)
